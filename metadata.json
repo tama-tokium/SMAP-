@@ -1,0 +1,7 @@
+{
+  "name": "Customer Map Visualizer (Google Maps Integrated)",
+  "description": "Visualize customers and leverage Gemini's Google Maps grounding for intelligent area analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
